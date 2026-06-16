@@ -1,0 +1,34 @@
+{
+  "name": "@designcatering/design-system-skill",
+  "version": "1.0.0",
+  "description": "Figma → Component → Storybook workflow guide. Installs as a slash command into Claude Code, Cursor, Windsurf, Copilot, Continue, Aider, and Antigravity.",
+  "license": "MIT",
+  "author": "designcatering",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/designcatering/Design-system---figma---storybook.git"
+  },
+  "homepage": "https://github.com/designcatering/Design-system---figma---storybook#readme",
+  "keywords": [
+    "design-system",
+    "figma",
+    "storybook",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "ai-skill",
+    "slash-command",
+    "component-library"
+  ],
+  "bin": {
+    "ds-install": "./install.sh"
+  },
+  "files": [
+    "install.sh",
+    "design-system-figma-storybook.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16"
+  }
+}

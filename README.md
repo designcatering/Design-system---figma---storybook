@@ -131,9 +131,12 @@ curl -fsSL https://raw.githubusercontent.com/designcatering/Design-system---figm
 ## npm install
 
 ```bash
-# Coming soon — follow this repo for the npm package release
 npm install -g @designcatering/design-system-skill
+ds-install
 ```
+
+Install globally, then run `ds-install`. The interactive prompt asks which agent and
+framework you use, then writes the skill to the right location — no manual file-wrangling.
 
 ---
 
